@@ -1,0 +1,5 @@
+_version = 4
+
+[server]
+	generationRequestRateLimit = 100
+	playerBandwidthLimit = 4000

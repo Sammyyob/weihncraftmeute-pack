@@ -1,0 +1,13 @@
+name = "Sturdy Farmland - Growth Edition"
+filename = "dew_drop_farmland_growth-10.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "518baec53aece432842c8a6290a40ddc06863ce2"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9568048
+project-id = 1172429

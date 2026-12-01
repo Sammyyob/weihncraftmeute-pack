@@ -1,0 +1,37 @@
+{
+  "loading_priority": 1,
+  "type": "origins:active_self",
+  "name": "Fertilizing Techniques",
+  "description": "Every 150 seconds, unleash a bone meal pulse affecting nearby crops, saplings, and plants.",
+  "badges": [
+    {
+      "type": "origins:keybind",
+      "sprite": "origins:textures/gui/badge/active.png",
+      "text": "Active ability, use with %s."
+    }
+  ],
+  "entity_action": {
+    "type": "origins:and",
+    "actions": [
+      {
+        "type": "medievalorigins:area_bonemeal",
+        "radius": 6,
+        "vertical_radius": 3,
+        "particle_effect": "minecraft:composter"
+      },
+      {
+        "type": "origins:execute_command",
+        "command": "playsound minecraft:item.bone_meal.use master @s ~ ~ ~ 0.8 1.2"
+      }
+    ]
+  },
+  "cooldown": 3000,
+  "key": {
+    "key": "key.medievalorigins.tertiary_active"
+  },
+  "hud_render": {
+    "should_render": true,
+    "sprite_location": "origins:textures/gui/community/huang/resource_bar_02.png",
+    "bar_index": 8
+  }
+}

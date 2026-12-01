@@ -1,0 +1,8 @@
+{
+  "loading_priority": 1,
+  "type": "medievalorigins:modify_reputation",
+  "modifier": {
+    "operation": "set_total",
+    "value": -700
+  }
+}

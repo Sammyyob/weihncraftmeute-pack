@@ -1,0 +1,9 @@
+{
+  "replace": true,
+  "values": [
+    "minecraft:wheat",
+    "minecraft:beetroots",
+    "society:carrot",
+    "society:potato"
+  ]
+}

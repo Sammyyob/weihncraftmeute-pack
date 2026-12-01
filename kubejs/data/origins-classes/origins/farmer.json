@@ -1,0 +1,10 @@
+{
+  "loading_priority": 1,
+  "powers": [
+    "origins-classes:farmer_harvest_bonus",
+    "origins-classes:farmer_area_bonemeal"
+  ],
+  "icon": "minecraft:wheat",
+  "order": 1,
+  "impact": 0
+}

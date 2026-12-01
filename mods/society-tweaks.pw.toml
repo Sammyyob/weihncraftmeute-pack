@@ -1,0 +1,13 @@
+name = "Society Tweaks"
+filename = "society-1.25.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e2063088aab4905dbdc1ea3b6521d888527f3da6"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9791112
+project-id = 1424785

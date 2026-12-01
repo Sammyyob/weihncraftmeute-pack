@@ -1,0 +1,17 @@
+console.info("[SOCIETY] checkSkullCavernLogin.js loaded");
+
+PlayerEvents.loggedIn((e) => {
+  const { player, level, server } = e;
+  if (level.dimension === "society:skull_cavern") {
+    const chunkDay =
+      level.persistentData.chunkParityMap[level.getChunkAt(player.getPos()).pos.toString()].day;
+
+    if (Number(chunkDay) > Number(player.persistentData.skullCavernEnterDay)) {
+      player.persistentData.skullCavernEnterDay = -1;
+      global.teleportHome(player, server, player.level);
+      player.tell(Text.translatable("society.skull_cavern.fainted"));
+      player.potionEffects.add("minecraft:slowness", 310, 3, true, false);
+      player.potionEffects.add("minecraft:darkness", 310, 0, true, false);
+    }
+  }
+});

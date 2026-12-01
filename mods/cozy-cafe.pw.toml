@@ -1,0 +1,13 @@
+name = "Cozy Cafe"
+filename = "cozycafe-1.13-all.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "4054031003106f14da07537e80c19396a1546943"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9700781
+project-id = 1590319

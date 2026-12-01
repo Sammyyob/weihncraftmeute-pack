@@ -1,0 +1,26 @@
+{
+  "loading_priority": 1,
+  "type": "origins:action_on_callback",
+  "name": "Bountiful Harvest",
+  "description": "When right-click harvesting mature crops, there is a 30% chance to receive bonus produce (no extra seeds).",
+  "entity_action_added": {
+    "type": "origins:execute_command",
+    "command": "tag @s add wkm_farmer_harvest"
+  },
+  "entity_action_gained": {
+    "type": "origins:execute_command",
+    "command": "tag @s add wkm_farmer_harvest"
+  },
+  "entity_action_respawned": {
+    "type": "origins:execute_command",
+    "command": "tag @s add wkm_farmer_harvest"
+  },
+  "entity_action_lost": {
+    "type": "origins:execute_command",
+    "command": "tag @s remove wkm_farmer_harvest"
+  },
+  "entity_action_removed": {
+    "type": "origins:execute_command",
+    "command": "tag @s remove wkm_farmer_harvest"
+  }
+}

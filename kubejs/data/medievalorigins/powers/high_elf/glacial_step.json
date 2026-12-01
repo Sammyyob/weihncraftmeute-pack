@@ -1,0 +1,175 @@
+{
+  "loading_priority": 1,
+  "hidden": true,
+  "type": "origins:multiple",
+  "wkm_walk": {
+    "type": "origins:walk_on_fluid",
+    "fluid": "minecraft:water",
+    "condition": {
+      "type": "origins:and",
+      "conditions": [
+        {
+          "type": "origins:in_block_anywhere",
+          "comparison": "==",
+          "compare_to": 0,
+          "block_condition": {
+            "type": "origins:fluid",
+            "fluid_condition": {
+              "type": "origins:in_tag",
+              "tag": "minecraft:water"
+            }
+          }
+        },
+        {
+          "type": "origins:or",
+          "conditions": [
+            {
+              "type": "origins:equipped_item",
+              "equipment_slot": "mainhand",
+              "item_condition": {
+                "type": "origins:ingredient",
+                "ingredient": {
+                  "tag": "medievalorigins:ice"
+                }
+              }
+            },
+            {
+              "type": "origins:equipped_item",
+              "equipment_slot": "offhand",
+              "item_condition": {
+                "type": "origins:ingredient",
+                "ingredient": {
+                  "tag": "medievalorigins:ice"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "speed": {
+    "type": "origins:conditioned_attribute",
+    "modifier": {
+      "attribute": "minecraft:generic.movement_speed",
+      "operation": "addition",
+      "value": 0.02,
+      "name": "Water walking speed"
+    },
+    "tick_rate": 5,
+    "condition": {
+      "type": "origins:and",
+      "conditions": [
+        {
+          "type": "origins:or",
+          "conditions": [
+            {
+              "type": "origins:fluid_height",
+              "fluid": "minecraft:water",
+              "comparison": ">",
+              "compare_to": 0.0
+            },
+            {
+              "type": "origins:in_block_anywhere",
+              "comparison": ">=",
+              "compare_to": 1,
+              "block_condition": {
+                "type": "origins:fluid",
+                "fluid_condition": {
+                  "type": "origins:in_tag",
+                  "tag": "minecraft:water"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "origins:or",
+          "conditions": [
+            {
+              "type": "origins:equipped_item",
+              "equipment_slot": "mainhand",
+              "item_condition": {
+                "type": "origins:ingredient",
+                "ingredient": {
+                  "tag": "medievalorigins:ice"
+                }
+              }
+            },
+            {
+              "type": "origins:equipped_item",
+              "equipment_slot": "offhand",
+              "item_condition": {
+                "type": "origins:ingredient",
+                "ingredient": {
+                  "tag": "medievalorigins:ice"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "particles": {
+    "type": "origins:action_over_time",
+    "entity_action": {
+      "type": "origins:execute_command",
+      "command": "function medievalorigins:mdvlorigins/water_walk"
+    },
+    "interval": 10,
+    "condition": {
+      "type": "origins:and",
+      "conditions": [
+        {
+          "type": "origins:or",
+          "conditions": [
+            {
+              "type": "origins:fluid_height",
+              "fluid": "minecraft:water",
+              "comparison": ">",
+              "compare_to": 0.0
+            },
+            {
+              "type": "origins:in_block_anywhere",
+              "comparison": ">=",
+              "compare_to": 1,
+              "block_condition": {
+                "type": "origins:fluid",
+                "fluid_condition": {
+                  "type": "origins:in_tag",
+                  "tag": "minecraft:water"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "origins:or",
+          "conditions": [
+            {
+              "type": "origins:equipped_item",
+              "equipment_slot": "mainhand",
+              "item_condition": {
+                "type": "origins:ingredient",
+                "ingredient": {
+                  "tag": "medievalorigins:ice"
+                }
+              }
+            },
+            {
+              "type": "origins:equipped_item",
+              "equipment_slot": "offhand",
+              "item_condition": {
+                "type": "origins:ingredient",
+                "ingredient": {
+                  "tag": "medievalorigins:ice"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,13 @@
+name = "Mermod"
+filename = "mermod-forge-3.0.3+1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ORiydwz3/versions/ANkUj6aT/mermod-forge-3.0.3%2B1.20.1.jar"
+hash-format = "sha512"
+hash = "f0a2a8ea220d4a405849958f6f991b42bebef2e3a1e19b3900521b477b1a5c961dec9a5552a1faa4ad099d0ee2e4faf6019de44e613ef9b9d637ad1a7642af13"
+
+[update]
+[update.modrinth]
+mod-id = "ORiydwz3"
+version = "ANkUj6aT"

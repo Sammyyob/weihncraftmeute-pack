@@ -1,0 +1,13 @@
+name = "Icarus"
+filename = "Icarus-Forge-2.13.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Dw7M6XKW/versions/ozZnrBG3/Icarus-Forge-2.13.2.jar"
+hash-format = "sha512"
+hash = "c09e211c07579b2b25efeea126a9adc4b44773c3023633955e32ec94bd039196135b2a3f8cbf0c57ae5ee38037ed6250e527769b4a4ce26dd53be9b27f1b53f8"
+
+[update]
+[update.modrinth]
+mod-id = "Dw7M6XKW"
+version = "ozZnrBG3"
