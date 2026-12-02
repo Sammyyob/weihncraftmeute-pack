@@ -22,7 +22,9 @@
       "minecraft:slime",
       "minecraft:skeleton_horse",
       "species:limpet",
-      "windswept:chilled"
+      "windswept:chilled",
+      "minecraft:parched",
+      "minecraft:camel_husk"
     ],
     "dimension": "minecraft:overworld",
     "minheight": 50,
