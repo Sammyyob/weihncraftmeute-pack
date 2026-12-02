@@ -24917,6 +24917,10 @@ file = "kubejs/server_scripts/originsCompat.js"
 hash = "7453d6e18d81814ab64b9f3b0ea94a401ac86e8aee1392ccdf3c789cc65c2c5a"
 
 [[files]]
+file = "kubejs/server_scripts/originsCompatFlight.js"
+hash = "a585e21a06dcb4b01a75be81ae0917e146c842774bb3b08230c8ba86fcc1be6a"
+
+[[files]]
 file = "kubejs/server_scripts/pigracingCommand.js"
 hash = "6732e53be577f428fdc81498562a0fe5a89e45194abe9710c32f8900331eba52"
 
