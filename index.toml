@@ -2241,6 +2241,10 @@ file = "config/horseman-common.toml"
 hash = "811ff39a7ad1cde5599287a101d423954dc3f608beaa364171cd0a5061c2aeb9"
 
 [[files]]
+file = "config/icarus.jsonc"
+hash = "c393f91652f8e80b4a146e8bcaaa3297b63808bf9c19e1f6a245da311bbee0d6"
+
+[[files]]
 file = "config/immediatelyfast.json"
 hash = "2855f4c1f0d4aa33a2bd1ae4e40f4bf17471d13759adbd6e2c0fceb2e8268d9b"
 
