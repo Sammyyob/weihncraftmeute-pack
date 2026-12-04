@@ -19041,6 +19041,10 @@ file = "kubejs/data/medievalorigins/powers/pixie/troublemaker.json"
 hash = "054e85e1473b54fac4a3596921dfc622ffacdd77c3a5ef5182a1e270ead2f5f5"
 
 [[files]]
+file = "kubejs/data/medievalorigins/powers/pixie/wings.json"
+hash = "83bf30aa91ce8f39638e1e1eb42ebef7ce249eef3ba07f6e6b556c529157c478"
+
+[[files]]
 file = "kubejs/data/medievalorigins/powers/plague_victim/contagious.json"
 hash = "054e85e1473b54fac4a3596921dfc622ffacdd77c3a5ef5182a1e270ead2f5f5"
 
@@ -25165,8 +25169,8 @@ file = "kubejs/server_scripts/wkmDietTags.js"
 hash = "1a6de7c687e3377bef2eeec6505888682d5b4760b923fbcdc02d0ee45c876f99"
 
 [[files]]
-file = "kubejs/server_scripts/wkmFaeWings.js"
-hash = "7199dfd9bfdc710c99cb782ff5cca800e4efb67338eb5817db538737b56f6c50"
+file = "kubejs/server_scripts/wkmOriginWings.js"
+hash = "47667c4ae809d6b7f4eab9e38cf82a1eff386b3c16af5e05d4e34864be3d8385"
 
 [[files]]
 file = "kubejs/startup_scripts/_config.js"
