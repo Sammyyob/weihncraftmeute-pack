@@ -1,0 +1,98 @@
+{
+  "loading_priority": 1,
+  "type": "origins:multiple",
+  "wkm_twilight_buff": {
+    "type": "origins:conditioned_attribute",
+    "modifiers": [
+      {
+        "attribute": "minecraft:generic.movement_speed",
+        "operation": "multiply_base",
+        "value": 0.5
+      },
+      {
+        "attribute": "minecraft:generic.attack_speed",
+        "operation": "multiply_base",
+        "value": 0.5
+      }
+    ],
+    "condition": {
+      "type": "origins:or",
+      "conditions": [
+        {
+          "type": "origins:or",
+          "conditions": [
+            {
+              "type": "origins:time_of_day",
+              "comparison": "<",
+              "compare_to": 2000
+            },
+            {
+              "type": "origins:time_of_day",
+              "comparison": ">",
+              "compare_to": 22000
+            }
+          ]
+        },
+        {
+          "type": "origins:and",
+          "conditions": [
+            {
+              "type": "origins:time_of_day",
+              "comparison": ">",
+              "compare_to": 10000
+            },
+            {
+              "type": "origins:time_of_day",
+              "comparison": "<",
+              "compare_to": 14000
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "wkm_other_times_speed": {
+    "type": "origins:conditioned_attribute",
+    "modifier": {
+      "attribute": "minecraft:generic.movement_speed",
+      "operation": "multiply_base",
+      "value": 0.05
+    },
+    "condition": {
+      "type": "origins:or",
+      "inverted": true,
+      "conditions": [
+        {
+          "type": "origins:or",
+          "conditions": [
+            {
+              "type": "origins:time_of_day",
+              "comparison": "<",
+              "compare_to": 2000
+            },
+            {
+              "type": "origins:time_of_day",
+              "comparison": ">",
+              "compare_to": 22000
+            }
+          ]
+        },
+        {
+          "type": "origins:and",
+          "conditions": [
+            {
+              "type": "origins:time_of_day",
+              "comparison": ">",
+              "compare_to": 10000
+            },
+            {
+              "type": "origins:time_of_day",
+              "comparison": "<",
+              "compare_to": 14000
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

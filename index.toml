@@ -5558,7 +5558,7 @@ hash = "3548ed627db7a70e0d9e1e09eede8213d466f503baa40706fe854dc6e7ca0847"
 
 [[files]]
 file = "kubejs/assets/medievalorigins/lang/en_us.json"
-hash = "83c4c736042b60931371a1ddd28fc81bb39affa2c8511af2bd1f2c7c9048ed7a"
+hash = "58509df942509b6adb6161059cf13c4bd84899c124fd5565f1fca26095b5d190"
 
 [[files]]
 file = "kubejs/assets/minecraft/lang/en_us.json"
@@ -19001,8 +19001,16 @@ file = "kubejs/data/medievalorigins/origins/incubus.json"
 hash = "ff869b40ab0d0e952e8cd311aa154d10c0e23e2db0724225e70ffbaa28891126"
 
 [[files]]
+file = "kubejs/data/medievalorigins/powers/alfiq/crepuscular.json"
+hash = "59698395023e81298567bb9e33f2d0b60c63ec5d858003e3c630173d46f2a343"
+
+[[files]]
 file = "kubejs/data/medievalorigins/powers/alfiq/pickpocket.json"
-hash = "c0ef0faddaa0f196d652f811321ffcdefaf3354208656614659bf0976b2234ab"
+hash = "f86935ddc26acc3a6890b20c6671110a109b77d09f8d7ec9c88da2c3576ed468"
+
+[[files]]
+file = "kubejs/data/medievalorigins/powers/alfiq/pounce.json"
+hash = "c89be11fdab0aba2fc76fc76e2a9753a0674963b9fb006ff4e966c3e5f829907"
 
 [[files]]
 file = "kubejs/data/medievalorigins/powers/fae/natures_blessing.json"

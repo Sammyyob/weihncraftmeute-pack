@@ -1,7 +1,7 @@
 {
   "loading_priority": 1,
   "type": "origins:multiple",
-  "steal_spurs": {
+  "wkm_steal_iron_coins": {
     "type": "origins:action_on_entity_use",
     "bientity_action": {
       "type": "origins:and",
@@ -32,39 +32,11 @@
               "element": {
                 "type": "origins:actor_action",
                 "action": {
-                  "type": "origins:choice",
-                  "actions": [
-                    {
-                      "element": {
-                        "type": "origins:give",
-                        "stack": {
-                          "item": "numismatics:spur",
-                          "amount": 1
-                        }
-                      },
-                      "weight": 1
-                    },
-                    {
-                      "element": {
-                        "type": "origins:give",
-                        "stack": {
-                          "item": "numismatics:spur",
-                          "amount": 2
-                        }
-                      },
-                      "weight": 1
-                    },
-                    {
-                      "element": {
-                        "type": "origins:give",
-                        "stack": {
-                          "item": "numismatics:spur",
-                          "amount": 3
-                        }
-                      },
-                      "weight": 1
-                    }
-                  ]
+                  "type": "origins:give",
+                  "stack": {
+                    "item": "numismatics:sprocket",
+                    "amount": 3
+                  }
                 }
               },
               "weight": 1
