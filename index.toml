@@ -5558,7 +5558,7 @@ hash = "3548ed627db7a70e0d9e1e09eede8213d466f503baa40706fe854dc6e7ca0847"
 
 [[files]]
 file = "kubejs/assets/medievalorigins/lang/en_us.json"
-hash = "58509df942509b6adb6161059cf13c4bd84899c124fd5565f1fca26095b5d190"
+hash = "3940152ef1ceed3b539fcd3fcb204ddbdb9913213bb8d3db1945beffd250fff3"
 
 [[files]]
 file = "kubejs/assets/minecraft/lang/en_us.json"
@@ -19010,7 +19010,7 @@ hash = "f86935ddc26acc3a6890b20c6671110a109b77d09f8d7ec9c88da2c3576ed468"
 
 [[files]]
 file = "kubejs/data/medievalorigins/powers/alfiq/pounce.json"
-hash = "c89be11fdab0aba2fc76fc76e2a9753a0674963b9fb006ff4e966c3e5f829907"
+hash = "7f7cf18ff32372eac73e1061f36f20679223442d2b9e7663ab7e6a55a0f224df"
 
 [[files]]
 file = "kubejs/data/medievalorigins/powers/fae/natures_blessing.json"
@@ -19898,7 +19898,7 @@ hash = "b1eb041ff888a4ba8dcb53d88357e90ab0caa85d24134d81bf2b8b42b04810a2"
 
 [[files]]
 file = "kubejs/data/origins/tags/items/meat.json"
-hash = "66a2deda5797512942d46eea21e30c52ddf06f84973a7dd4c3b9a39e792f014b"
+hash = "337b307e95c3baae24f9adca2670d9218e1d7f66fdfc70db5b7cd5ffb6da8433"
 
 [[files]]
 file = "kubejs/data/pamhc2trees/loot_tables/blocks/pamapple.json"
@@ -25151,6 +25151,10 @@ hash = "730892671a08beb4472ec04213fe20b2f1ef40b8a74972614907f00a57aac3e6"
 [[files]]
 file = "kubejs/server_scripts/upgradePond.js"
 hash = "7dfaf1fbdf649edf88c7807f32d31297fbc000724211400cfde1440f4cbf51b4"
+
+[[files]]
+file = "kubejs/server_scripts/wkmCropTags.js"
+hash = "baa7cb663143e06570a907065ea1b299c6f98de83faa1afd08db646a2bfde29e"
 
 [[files]]
 file = "kubejs/server_scripts/wkmDietTags.js"

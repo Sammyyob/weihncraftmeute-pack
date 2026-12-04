@@ -5,5 +5,5 @@
   "power.medievalorigins.fae/nourishment.description": "Spread a burst of vital life energy, instantly fertilizing nearby grass.",
   "power.medievalorigins.alfiq/pickpocket.description": "Right click the back of a villager while crouching with empty paws for a chance to steal 3 iron coins. Or get caught. Rumor has it you may be able to steal from other players.",
   "power.medievalorigins.alfiq/crepuscular.description": "Near sunrise and sunset (extended window), Alfiq move and attack much more quickly (+50%). At other times, they have +5% movement speed.",
-  "power.medievalorigins.alfiq/pounce.description": "After crouching for 0.5s to charge up, Alfiq can leap forward a great distance (3s cooldown). Striking an enemy during the pounce deals bonus damage."
+  "power.medievalorigins.alfiq/pounce.description": "Hold the Tertiary Active key (default V) for 0.5s to charge up, then release it to leap forward a great distance (3s cooldown). Striking an enemy during the pounce deals bonus damage."
 }
