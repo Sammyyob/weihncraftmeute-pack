@@ -19021,6 +19021,10 @@ file = "kubejs/data/medievalorigins/powers/fae/nourishment.json"
 hash = "17192abee0dd0e80f357b3e207fb446f7825b3b2e50e9cb39731d51dc549c509"
 
 [[files]]
+file = "kubejs/data/medievalorigins/powers/fae/wings.json"
+hash = "83bf30aa91ce8f39638e1e1eb42ebef7ce249eef3ba07f6e6b556c529157c478"
+
+[[files]]
 file = "kubejs/data/medievalorigins/powers/high_elf/extrusive_movement.json"
 hash = "1ebd52256bf8141165c974956f8c31e718da4ed00525938b6ad2b5b758059208"
 
