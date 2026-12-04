@@ -19881,6 +19881,10 @@ file = "kubejs/data/origins/powers/cat_vision.json"
 hash = "baa8d478c2271e3e809d35fe2be2900b7f796204f5e35dc3f188df8a62a9835a"
 
 [[files]]
+file = "kubejs/data/origins/powers/vegetarian.json"
+hash = "7407b170de82783bfa858afc542c78218fb2b27fe6b53d7aa1c88f6a96bcc58f"
+
+[[files]]
 file = "kubejs/data/origins/powers/water_vision.json"
 hash = "432448d0da26c946ae9e525f24d95148ab2a0e2b1ba1bbb6b57eabb9e03c10fa"
 
@@ -19889,8 +19893,12 @@ file = "kubejs/data/origins/powers/water_vulnerability.json"
 hash = "e37e124df8cb925baf18a2e73c0c2e82f9432ba2e486af1c082e707ec0cb1666"
 
 [[files]]
+file = "kubejs/data/origins/tags/items/ignore_diet.json"
+hash = "b1eb041ff888a4ba8dcb53d88357e90ab0caa85d24134d81bf2b8b42b04810a2"
+
+[[files]]
 file = "kubejs/data/origins/tags/items/meat.json"
-hash = "d039f6858c7f7edd9859eb6d1886dea9197eaa5a2060d46297ba85b9b01d110c"
+hash = "66a2deda5797512942d46eea21e30c52ddf06f84973a7dd4c3b9a39e792f014b"
 
 [[files]]
 file = "kubejs/data/pamhc2trees/loot_tables/blocks/pamapple.json"
@@ -24317,6 +24325,10 @@ file = "kubejs/data/windswept/tags/worldgen/biome/has_structure/frozen_village.j
 hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
 
 [[files]]
+file = "kubejs/data/wkm/tags/items/contains_meat.json"
+hash = "c0210e625aaac3f63b38f1095ab4e77fb53900e0ae7d4d3b18644cb26c8e820c"
+
+[[files]]
 file = "kubejs/data/zetter/recipes/canvas.json"
 hash = "f22b318fe847491b86884e17e239a70bac2cb15c6394eb3084809797a53b1a2a"
 
@@ -25139,6 +25151,10 @@ hash = "730892671a08beb4472ec04213fe20b2f1ef40b8a74972614907f00a57aac3e6"
 [[files]]
 file = "kubejs/server_scripts/upgradePond.js"
 hash = "7dfaf1fbdf649edf88c7807f32d31297fbc000724211400cfde1440f4cbf51b4"
+
+[[files]]
+file = "kubejs/server_scripts/wkmDietTags.js"
+hash = "1a6de7c687e3377bef2eeec6505888682d5b4760b923fbcdc02d0ee45c876f99"
 
 [[files]]
 file = "kubejs/startup_scripts/_config.js"
