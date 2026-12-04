@@ -25165,6 +25165,10 @@ file = "kubejs/server_scripts/wkmDietTags.js"
 hash = "1a6de7c687e3377bef2eeec6505888682d5b4760b923fbcdc02d0ee45c876f99"
 
 [[files]]
+file = "kubejs/server_scripts/wkmFaeWings.js"
+hash = "7199dfd9bfdc710c99cb782ff5cca800e4efb67338eb5817db538737b56f6c50"
+
+[[files]]
 file = "kubejs/startup_scripts/_config.js"
 hash = "9027b9faeb5af7a5ffb224f3b363f56833152067c60a66a13e2a6386939a22a7"
 
