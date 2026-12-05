@@ -25565,6 +25565,10 @@ file = "kubejs/startup_scripts/skullCavernSleep.js"
 hash = "4bf38d51c124ea26cf9d1b940d264c4a57758be81e81c764e140d37d74e10457"
 
 [[files]]
+file = "kubejs/startup_scripts/wkmPrismaticDurability.js"
+hash = "f48c417a2eab2627b5c0ac1be20e800afe3b89f1a4919b9a6c59fd14bdca0414"
+
+[[files]]
 file = "mods/additional-attributes.pw.toml"
 hash = "35bf9c9b8ccbb30088763141e4207cff84eef39f84f974cb9f348a8a4c36a58a"
 metafile = true
