@@ -25157,6 +25157,10 @@ file = "kubejs/server_scripts/tags/terralithWorldgenTags.js"
 hash = "730892671a08beb4472ec04213fe20b2f1ef40b8a74972614907f00a57aac3e6"
 
 [[files]]
+file = "kubejs/server_scripts/tags/wkmSeasonBiomes.js"
+hash = "2d17e4a99ec354001c67c5029c66de467c051e60243b022a568a4d6a259b5cdc"
+
+[[files]]
 file = "kubejs/server_scripts/upgradePond.js"
 hash = "7dfaf1fbdf649edf88c7807f32d31297fbc000724211400cfde1440f4cbf51b4"
 
