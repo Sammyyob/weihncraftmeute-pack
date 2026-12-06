@@ -19001,6 +19001,10 @@ file = "kubejs/data/medievalorigins/origins/incubus.json"
 hash = "ff869b40ab0d0e952e8cd311aa154d10c0e23e2db0724225e70ffbaa28891126"
 
 [[files]]
+file = "kubejs/data/medievalorigins/origins/ogre.json"
+hash = "adeb411e24fb0ddd050b63bd15e50f338b23db914cba875b94be0dbb15dbcf9e"
+
+[[files]]
 file = "kubejs/data/medievalorigins/powers/alfiq/crepuscular.json"
 hash = "59698395023e81298567bb9e33f2d0b60c63ec5d858003e3c630173d46f2a343"
 
@@ -19031,6 +19035,10 @@ hash = "1ebd52256bf8141165c974956f8c31e718da4ed00525938b6ad2b5b758059208"
 [[files]]
 file = "kubejs/data/medievalorigins/powers/high_elf/glacial_step.json"
 hash = "9a1644737774cac14e9658a2d67da1336c7ae71c9329e0fecaf54fea157274c1"
+
+[[files]]
+file = "kubejs/data/medievalorigins/powers/ogre/wkm_belly.json"
+hash = "fe50d51547b087f57369ba1b071d50fcc3b911734cdbd4a7458025a808a552bc"
 
 [[files]]
 file = "kubejs/data/medievalorigins/powers/pixie/good_fortunes.json"
@@ -25174,7 +25182,7 @@ hash = "1a6de7c687e3377bef2eeec6505888682d5b4760b923fbcdc02d0ee45c876f99"
 
 [[files]]
 file = "kubejs/server_scripts/wkmOriginWings.js"
-hash = "47667c4ae809d6b7f4eab9e38cf82a1eff386b3c16af5e05d4e34864be3d8385"
+hash = "4a7bdc0756a421163255ea7ce87ae520d7ef1f8fc21e66ba0d4e80bd815434db"
 
 [[files]]
 file = "kubejs/startup_scripts/_config.js"

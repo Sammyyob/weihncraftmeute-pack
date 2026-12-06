@@ -1,0 +1,94 @@
+{
+  "type": "origins:multiple",
+  "name": "Suck In",
+  "description": "Press the Secondary Active key (default H) to take a deep breath and suck in your belly: your hitbox becomes as narrow as a normal player's (0.6 instead of 0.9 blocks), so you can climb down ropes and pass open doors. A cloud bar shows while your belly is sucked in. Press again to breathe out and relax. Your height does not change.",
+  "toggle": {
+    "type": "origins:toggle",
+    "active_by_default": false,
+    "retain_state": true,
+    "key": {
+      "key": "key.origins.secondary_active",
+      "continuous": false
+    }
+  },
+  "narrow": {
+    "type": "origins:action_over_time",
+    "interval": 20,
+    "condition": {
+      "type": "origins:power_active",
+      "power": "medievalorigins:ogre/wkm_belly_toggle"
+    },
+    "entity_action": {
+      "type": "origins:execute_command",
+      "command": "scale set pehkui:hitbox_width 0.667 @s"
+    },
+    "rising_action": {
+      "type": "origins:and",
+      "actions": [
+        {
+          "type": "origins:execute_command",
+          "command": "scale set pehkui:hitbox_width 0.667 @s"
+        },
+        {
+          "type": "origins:execute_command",
+          "command": "playsound trials:breeze_charge player @a ~ ~ ~ 0.8 0.7"
+        },
+        {
+          "type": "origins:execute_command",
+          "command": "particle minecraft:cloud ^ ^2.3 ^0.5 0.15 0.1 0.15 0.01 6"
+        },
+        {
+          "type": "origins:execute_command",
+          "command": "title @s actionbar {\"text\":\"Belly sucked in\",\"color\":\"green\"}"
+        }
+      ]
+    },
+    "falling_action": {
+      "type": "origins:and",
+      "actions": [
+        {
+          "type": "origins:execute_command",
+          "command": "scale reset pehkui:hitbox_width @s"
+        },
+        {
+          "type": "origins:execute_command",
+          "command": "playsound trials:wind_charge player @a ~ ~ ~ 0.8 0.6"
+        },
+        {
+          "type": "origins:execute_command",
+          "command": "particle minecraft:cloud ^ ^2.3 ^0.8 0.2 0.1 0.2 0.03 10"
+        },
+        {
+          "type": "origins:execute_command",
+          "command": "title @s actionbar {\"text\":\"Belly relaxed\",\"color\":\"gray\"}"
+        }
+      ]
+    }
+  },
+  "indicator": {
+    "type": "origins:resource",
+    "min": 0,
+    "max": 1,
+    "start_value": 1,
+    "hud_render": {
+      "should_render": true,
+      "sprite_location": "origins:textures/gui/community/huang/resource_bar_01.png",
+      "bar_index": 11,
+      "condition": {
+        "type": "origins:power_active",
+        "power": "medievalorigins:ogre/wkm_belly_toggle"
+      }
+    }
+  },
+  "cleanup": {
+    "type": "origins:action_on_callback",
+    "entity_action_lost": {
+      "type": "origins:execute_command",
+      "command": "scale reset pehkui:hitbox_width @s"
+    },
+    "entity_action_removed": {
+      "type": "origins:execute_command",
+      "command": "scale reset pehkui:hitbox_width @s"
+    }
+  }
+}
