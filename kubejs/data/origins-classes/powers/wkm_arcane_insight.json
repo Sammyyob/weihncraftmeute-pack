@@ -1,0 +1,16 @@
+{
+  "loading_priority": 1,
+  "type": "origins:modify_xp_gain",
+  "name": "Arcane Insight",
+  "description": "You gain 50% more experience from experience orbs, fueling your enchanting.",
+  "modifiers": [
+    {
+      "operation": "multiply_base_multiplicative",
+      "value": 0.5
+    },
+    {
+      "operation": "add_base_late",
+      "value": 0.5
+    }
+  ]
+}

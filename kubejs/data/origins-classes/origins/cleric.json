@@ -1,0 +1,10 @@
+{
+  "loading_priority": 1,
+  "powers": [
+    "origins-classes:longer_potions",
+    "origins-classes:wkm_arcane_insight"
+  ],
+  "icon": "minecraft:potion",
+  "order": 7,
+  "impact": 0
+}

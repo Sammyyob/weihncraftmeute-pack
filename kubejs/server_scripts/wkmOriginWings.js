@@ -3,6 +3,7 @@
 // bei bestehenden Spielern nur in den Quellen, ohne aktive Instanz (2026-12-04: `power grant` meldete
 // "already had", `power has` schlug fehl, Gleiten ging nicht). Revoke + Grant stellt sie her.
 // C38: dieselbe Absicherung für die neue Oger-Power ogre/wkm_belly (bestehende Oger bekommen sie beim Login).
+// C39: ebenso für die neue Cleric-Power wkm_arcane_insight (Merkmal: longer_potions, nur beim Cleric).
 // `power has` liefert die Anzahl der Treffer (0/1) als Befehlsergebnis.
 // Einträge: [Merkmal der Origin, zu prüfende Power, neu zu vergebende Power, Quelle]
 PlayerEvents.loggedIn((event) => {
@@ -12,6 +13,7 @@ PlayerEvents.loggedIn((event) => {
     ["medievalorigins:fae/wings", "medievalorigins:fae/wings_wkm_wings", "medievalorigins:fae/wings_wkm_wings", "medievalorigins:fae"],
     ["medievalorigins:pixie/wings", "medievalorigins:pixie/wings_wkm_wings", "medievalorigins:pixie/wings_wkm_wings", "medievalorigins:pixie"],
     ["medievalorigins:ogre/gargantuan", "medievalorigins:ogre/wkm_belly_toggle", "medievalorigins:ogre/wkm_belly", "medievalorigins:ogre"],
+    ["origins-classes:longer_potions", "origins-classes:wkm_arcane_insight", "origins-classes:wkm_arcane_insight", "origins-classes:cleric"],
   ];
   server.scheduleInTicks(20, () => {
     checks.forEach((w) => {

@@ -19861,6 +19861,10 @@ file = "kubejs/data/oreganized/tags/worldgen/biome/rich_in_lead_ore.json"
 hash = "19697430c4a3627dbde71596b4d0e9c64340499b83725de98538c94633163daa"
 
 [[files]]
+file = "kubejs/data/origins-classes/origins/cleric.json"
+hash = "ae719cb82d5f231e776b6996b9a2456602427e407cf2a9413a0a56601e0e5f81"
+
+[[files]]
 file = "kubejs/data/origins-classes/origins/farmer.json"
 hash = "a7e9625baee91436f6e154d33032d72d0e0419aaa8e4e0274a1e01149b4c4260"
 
@@ -19883,6 +19887,10 @@ hash = "76abf511f31ed4bd190a202f54186cc44d7ed16f3222e829da35e985c06f4bd1"
 [[files]]
 file = "kubejs/data/origins-classes/powers/farmer_harvest_bonus.json"
 hash = "e4e4bc1f42c11e758a972bb473dfd0a3d71241d794c821be6bb66d43feff1bce"
+
+[[files]]
+file = "kubejs/data/origins-classes/powers/wkm_arcane_insight.json"
+hash = "80d6432ea4dee0dd0e1091d8451716aaff4041ee45e1b14646badcde763f5d8a"
 
 [[files]]
 file = "kubejs/data/origins/origins/blazeborn.json"
@@ -25182,7 +25190,7 @@ hash = "1a6de7c687e3377bef2eeec6505888682d5b4760b923fbcdc02d0ee45c876f99"
 
 [[files]]
 file = "kubejs/server_scripts/wkmOriginWings.js"
-hash = "4a7bdc0756a421163255ea7ce87ae520d7ef1f8fc21e66ba0d4e80bd815434db"
+hash = "62b8bc083c643582a0dd97d88d2da034bcb192bf3fe8baa39680a5ce434ab284"
 
 [[files]]
 file = "kubejs/startup_scripts/_config.js"
