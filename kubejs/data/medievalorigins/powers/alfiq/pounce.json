@@ -153,13 +153,17 @@
               },
               {
                 "type": "origins:add_velocity",
-                "y": 0.72,
+                "y": 0.8,
                 "space": "world"
               },
               {
-                "type": "origins:add_velocity",
-                "z": 1.6,
-                "space": "local_horizontal_normalized"
+                "type": "origins:delay",
+                "ticks": 2,
+                "action": {
+                  "type": "origins:add_velocity",
+                  "z": 1.6,
+                  "space": "local_horizontal_normalized"
+                }
               },
               {
                 "type": "origins:play_sound",
