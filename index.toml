@@ -27418,6 +27418,10 @@ file = "mods/wkm_dh_copycats-1.0.0.jar"
 hash = "8191748ca61925dbf7142fb941fc0b398ae46404b2eb6134362766d4dd37d583"
 
 [[files]]
+file = "mods/wkm_relics_sporefix-1.0.0.jar"
+hash = "1a341ac2233fa45c28b91708495b78b55aa32e07eb8ecba4dbc818e9cfe13ba6"
+
+[[files]]
 file = "mods/xxl-packets.pw.toml"
 hash = "afdb5a771ddf7d544e2eae73709930bb676450e14156ca86fc30b16352798ffb"
 metafile = true
